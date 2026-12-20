@@ -1,0 +1,1 @@
+This repo contains the executable files required to run Fallen Star, a game made by WOTNWB.
